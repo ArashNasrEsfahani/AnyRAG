@@ -1,0 +1,1 @@
+cd "/d/RAG Paper/work/run_v3"; OLLAMA_MODELS="D:/RAG Paper/work/run_v3/ollama_models" OLLAMA_HOST=127.0.0.1:11434 OLLAMA_NO_CLOUD=1 CUDA_VISIBLE_DEVICES=-1 OLLAMA_KEEP_ALIVE=60m exec ./ollama/ollama.exe serve

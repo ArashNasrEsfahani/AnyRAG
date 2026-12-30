@@ -1,0 +1,70 @@
+{
+"z-ai/glm-5.3-flash": [
+1.5e-07,
+5e-07
+],
+"openai/gpt-oss-120b": [
+3.7e-08,
+1.7e-07
+],
+"mistralai/mistral-large-2512": [
+5e-07,
+1.5e-06
+],
+"google/gemma-3-27b-it": [
+8e-08,
+1.6e-07
+],
+"openai/gpt-6-luna": [
+1.5e-07,
+7.5e-07
+],
+"openai/gpt-6.1-terra": [
+1.5e-06,
+7.500000000000001e-06
+],
+"google/gemini-3.7-flash": [
+1.125e-06,
+5.625e-06
+],
+"deepseek/deepseek-v4.1-flash-1214": [
+1e-07,
+4e-07
+],
+"qwen/qwen4-max": [
+2.1375e-06,
+6.4125e-06
+],
+"qwen/qwen4-35b-a3b": [
+1e-07,
+4e-07
+],
+"z-ai/glm-5.3": [
+6.75e-07,
+3e-06
+],
+"cohere/rerank-5-fast": [
+2e-08,
+0
+],
+"cohere/rerank-5-pro": [
+5e-08,
+0
+],
+"mongodb/rerank-3": [
+5e-08,
+0
+],
+"qwen/qwen3-reranker-8b": [
+2e-07,
+0
+],
+"qwen/qwen3-embedding-8b": [
+1e-08,
+0
+],
+"mongodb/voyage-4": [
+6e-08,
+0
+]
+}

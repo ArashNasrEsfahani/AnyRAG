@@ -1,0 +1,95 @@
+{
+ "schema": "pool-v1",
+ "pool_id": "BOOK-en",
+ "corpus": "K",
+ "description": "datasets v2: whole BOOK-en pool (all documents, question-independent) for the v2 dev and test runs",
+ "derived_from": "independent",
+ "selection": "every document of the frozen set BOOK_en (corpus K); no selection",
+ "created": "2026-09-25T16:25:49",
+ "frozen_sets": {
+  "BOOK_en": {
+   "fingerprint": "7d7583aa17fdd6f24747e6675e9f7674bcb0e2d0",
+   "n_docs": 11
+  }
+ },
+ "docs": [
+  {
+   "doc_id": "K.gutenberg-1015_parkman_oregon-trail.en",
+   "set": "BOOK_en",
+   "fingerprint": "0371b01b4fb1b8575f0e748d30e8053c3eaaeefa",
+   "text_sha1": "c0bdd9655979e715d523743e40bd1ffe24983177",
+   "chars": 722370
+  },
+  {
+   "doc_id": "K.gutenberg-1228_darwin_origin-of-species-1st-ed.en",
+   "set": "BOOK_en",
+   "fingerprint": "858e1fe09eec04e1fdcbe9f18d896f74a6b4bc54",
+   "text_sha1": "3cecf74325958c7aad659017c5e78826a7dc0920",
+   "chars": 932548
+  },
+  {
+   "doc_id": "K.gutenberg-14474_faraday_chemical-history-of-a-candle.en",
+   "set": "BOOK_en",
+   "fingerprint": "428190007b212975771c1558385071d23f138acf",
+   "text_sha1": "e8f6b0502a52101457da3ac98f0fc74d0299e1a6",
+   "chars": 220892
+  },
+  {
+   "doc_id": "K.gutenberg-147_paine_common-sense.en",
+   "set": "BOOK_en",
+   "fingerprint": "52331f4de9d969a4f43569b73699219904b2333e",
+   "text_sha1": "fe5fbcf0d8c5224b2520a175b833290347db2589",
+   "chars": 125209
+  },
+  {
+   "doc_id": "K.gutenberg-2009_darwin_origin-of-species-6th-ed.en",
+   "set": "BOOK_en",
+   "fingerprint": "be8114a2ba1adf4a5a5cbbfced82ba88a2615744",
+   "text_sha1": "0a3faf72442c5852e6cd63170a7cf5497fc05bd0",
+   "chars": 1257331
+  },
+  {
+   "doc_id": "K.gutenberg-20203_franklin_autobiography.en",
+   "set": "BOOK_en",
+   "fingerprint": "729de735fed68c9a9e995bb55adc6182da5b73c1",
+   "text_sha1": "f05743ea1d7eeccb129a0d7a7446d6459f3a0850",
+   "chars": 405298
+  },
+  {
+   "doc_id": "K.gutenberg-23_douglass_narrative.en",
+   "set": "BOOK_en",
+   "fingerprint": "8718698d091ce50e38890200f0af719069dd933a",
+   "text_sha1": "4f68f9852ccf2e7d1e633a49ba778111581d67f8",
+   "chars": 223767
+  },
+  {
+   "doc_id": "K.gutenberg-34901_mill_on-liberty.en",
+   "set": "BOOK_en",
+   "fingerprint": "a621d776615f3da7b7d60d252b8852fe7a4bd187",
+   "text_sha1": "e598b6d83a7d2c2f62f537aec04eb998dde363ca",
+   "chars": 305911
+  },
+  {
+   "doc_id": "K.gutenberg-4239_malthus_essay-on-population.en",
+   "set": "BOOK_en",
+   "fingerprint": "9767bd92a099bac8690b3ef737b3fd18359e9ef1",
+   "text_sha1": "95298abb55169b4e7025b86e0bca4b4d886cf568",
+   "chars": 318203
+  },
+  {
+   "doc_id": "K.gutenberg-815_tocqueville_democracy-in-america-part1.en",
+   "set": "BOOK_en",
+   "fingerprint": "f1cbbe71521586a506d0d7976500f11d4db7cb11",
+   "text_sha1": "92f9406abf2bf05c3ab3124b640c315c897bb39d",
+   "chars": 1110035
+  },
+  {
+   "doc_id": "K.gutenberg-833_veblen_theory-of-leisure-class.en",
+   "set": "BOOK_en",
+   "fingerprint": "b5d1e27d177062a771ab5cfa950a154aa65048a6",
+   "text_sha1": "a8533063d13d20ce818aef14fde8ed4a067d359d",
+   "chars": 642053
+  }
+ ],
+ "manifest_sha1": "aa11d6c898b9bdfa106d9c97b01b47110eceb2c9"
+}

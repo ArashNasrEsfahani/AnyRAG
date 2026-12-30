@@ -1,0 +1,123 @@
+{
+ "schema": "pool-v1",
+ "pool_id": "RPT-en",
+ "corpus": "D",
+ "description": "datasets v2: whole RPT-en pool (all documents, question-independent) for the v2 dev and test runs",
+ "derived_from": "independent",
+ "selection": "every document of the frozen set D_en (corpus D); no selection",
+ "created": "2026-09-25T16:25:49",
+ "frozen_sets": {
+  "D_en": {
+   "fingerprint": "69fddc0378229af95c138bc363913edb7b1776a2",
+   "n_docs": 15
+  }
+ },
+ "docs": [
+  {
+   "doc_id": "D.arcelormittal_annual-report_2023.en",
+   "set": "D_en",
+   "fingerprint": "6413e5e1fc953956f7d3eb9e73f4ccf03ba58390",
+   "text_sha1": "f32fb88506aaf5c5aa2a1879da688c7c2294e5eb",
+   "chars": 1791909
+  },
+  {
+   "doc_id": "D.arcelormittal_annual-report_2024.en",
+   "set": "D_en",
+   "fingerprint": "78ebde85abced3438469e26a73d3120a1ca5f278",
+   "text_sha1": "bd93f5cba685dc25086033dc735841ef20062cfc",
+   "chars": 1328555
+  },
+  {
+   "doc_id": "D.deliveryhero_annual-report_2024.en",
+   "set": "D_en",
+   "fingerprint": "36773befd9a7f68fd28c8476f2f1939783b49a7b",
+   "text_sha1": "334f10b5fce1a0e2daebfde8095b8ba6189e5759",
+   "chars": 832803
+  },
+  {
+   "doc_id": "D.leroy_annual-report_2024.en",
+   "set": "D_en",
+   "fingerprint": "323697ad0a58cfeef835d5d22ec6d99104e055b3",
+   "text_sha1": "0ade4a5f675c16822bb98a11de6f4bbb1b45dcbc",
+   "chars": 771091
+  },
+  {
+   "doc_id": "D.maersk_annual-report_2024.en",
+   "set": "D_en",
+   "fingerprint": "e0641b9b0ad1848ac9ccfa11c21bfdb62652a3c7",
+   "text_sha1": "60a91a017edb05335efea716181edbb6ac787c7f",
+   "chars": 762402
+  },
+  {
+   "doc_id": "D.mowi_integrated-annual-report_2022.en",
+   "set": "D_en",
+   "fingerprint": "a13289d9cc24f920e97074e81899210a18508465",
+   "text_sha1": "6974344385233d7dfabf896e56fd3ad0ca29bf84",
+   "chars": 887652
+  },
+  {
+   "doc_id": "D.mowi_integrated-annual-report_2023.en",
+   "set": "D_en",
+   "fingerprint": "17cba2829c8686f1963d5de01ac0a59808be0dd0",
+   "text_sha1": "78b14163bf42fbeaaf43587d1d1ebd5e44a94782",
+   "chars": 1013327
+  },
+  {
+   "doc_id": "D.mowi_integrated-annual-report_2024.en",
+   "set": "D_en",
+   "fingerprint": "3efe0f059d359ffd66f6639779a42225bc5b15f8",
+   "text_sha1": "c6d92a1488528b9e5ee8ec16b6ee7641b7757277",
+   "chars": 1115403
+  },
+  {
+   "doc_id": "D.riotinto_annual-report_2024.en",
+   "set": "D_en",
+   "fingerprint": "eb24453dce4f5183e104f86a0058419e21038a12",
+   "text_sha1": "4b92246e0eed2ccd29c6fa23d0fab87f15659a70",
+   "chars": 1574815
+  },
+  {
+   "doc_id": "D.tatasteel_integrated-report_2024.en",
+   "set": "D_en",
+   "fingerprint": "456e5a91d35af790c955fdab349fe468c15a7ddd",
+   "text_sha1": "58dcb3620a1aee8572d2af528be79f29e2e01652",
+   "chars": 1994276
+  },
+  {
+   "doc_id": "D.turkcell_form-20f_2024.en",
+   "set": "D_en",
+   "fingerprint": "df70c4f81c4b9122c6558f92f3e2a5307cef6a42",
+   "text_sha1": "4abce8c6bb799de3de8c52f897677abfb2a6dbaa",
+   "chars": 1164334
+  },
+  {
+   "doc_id": "D.vodafone_annual-report_2024.en",
+   "set": "D_en",
+   "fingerprint": "c7d701530e9027aedb9fe840bdb779585e269ed0",
+   "text_sha1": "bb7b0ef7e6028a3fb46e41c6e9b0ca85832d5443",
+   "chars": 1274439
+  },
+  {
+   "doc_id": "D.wise_annual-report_2024.en",
+   "set": "D_en",
+   "fingerprint": "c3f7a32a14e823f380b3221b2edc1af1c8d9e88f",
+   "text_sha1": "2704fccfceb0af431466a0d9c71f7d87947fe0f9",
+   "chars": 501838
+  },
+  {
+   "doc_id": "D.zalando_annual-report_2023.en",
+   "set": "D_en",
+   "fingerprint": "81f8f538b382dff56ecf3cb42a5fe36e079c5ae4",
+   "text_sha1": "5651b50a49a36402190da20f792dfec70ffd929c",
+   "chars": 631941
+  },
+  {
+   "doc_id": "D.zalando_annual-report_2024.en",
+   "set": "D_en",
+   "fingerprint": "fdc3e077b3307aaa470632baa6e4d164aba85511",
+   "text_sha1": "ccc3dc93f1db9d459b610fe454529ac257380c71",
+   "chars": 994143
+  }
+ ],
+ "manifest_sha1": "083eaa34617784ea404f29d78c6ac03dc7097459"
+}

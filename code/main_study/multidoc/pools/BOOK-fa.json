@@ -1,0 +1,81 @@
+{
+ "schema": "pool-v1",
+ "pool_id": "BOOK-fa",
+ "corpus": "K",
+ "description": "datasets v2: whole BOOK-fa pool (all documents, question-independent) for the v2 dev and test runs",
+ "derived_from": "independent",
+ "selection": "every document of the frozen set BOOK_fa (corpus K); no selection",
+ "created": "2026-09-25T16:25:49",
+ "frozen_sets": {
+  "BOOK_fa": {
+   "fingerprint": "44c6ddc0ece7911b698d7ce8a155a3e30b63285c",
+   "n_docs": 9
+  }
+ },
+ "docs": [
+  {
+   "doc_id": "K.wikisource_bahar_political-parties-vol1.fa",
+   "set": "BOOK_fa",
+   "fingerprint": "91cef517e2c520ad61599e8f310458f5de0ab98f",
+   "text_sha1": "ca3c4e5941892261d4e81165d56501f3a7769cc6",
+   "chars": 392458
+  },
+  {
+   "doc_id": "K.wikisource_christensen_iran-sasanian.fa",
+   "set": "BOOK_fa",
+   "fingerprint": "bd09ac38a7abb44291b40547a76446ae7716aabe",
+   "text_sha1": "07dece924fff92df56381fbb4f54ffdb4c1912e0",
+   "chars": 690548
+  },
+  {
+   "doc_id": "K.wikisource_foroughi_ancient-rome.fa",
+   "set": "BOOK_fa",
+   "fingerprint": "2ab78412de745c3fed6115703e3a24077af3a2bd",
+   "text_sha1": "6e9c546917ecf64b9f2c66a15b5a18be2ba608c3",
+   "chars": 425584
+  },
+  {
+   "doc_id": "K.wikisource_kasravi_azari.fa",
+   "set": "BOOK_fa",
+   "fingerprint": "66bb86c42fb387092c5c1e13b5528412a6fe6050",
+   "text_sha1": "8fc775455bc55e7af430f8557b04f1a8e32dabe7",
+   "chars": 111248
+  },
+  {
+   "doc_id": "K.wikisource_kasravi_khuzestan-500-years.fa",
+   "set": "BOOK_fa",
+   "fingerprint": "54e266976fe4f642ea4649866bb6d5e8b03ac737",
+   "text_sha1": "73c0c0025067b304bec0875cd8621dc99b6ff163",
+   "chars": 485161
+  },
+  {
+   "doc_id": "K.wikisource_kasravi_shir-o-khorshid.fa",
+   "set": "BOOK_fa",
+   "fingerprint": "43bc3b132ee8493c1d699387982a67b5248e42cf",
+   "text_sha1": "c40e5eac11b78e9d5bd0afb0fc84c2dd423c2e1f",
+   "chars": 36740
+  },
+  {
+   "doc_id": "K.wikisource_kasravi_tarikh-e-mashruteh.fa",
+   "set": "BOOK_fa",
+   "fingerprint": "6867d512d9bb2dc78ca1cb93340811682bffa203",
+   "text_sha1": "dc45d634cc82eb3148b02f4bb608d1a766289030",
+   "chars": 1546028
+  },
+  {
+   "doc_id": "K.wikisource_mahmoud_iran-britain-relations.fa",
+   "set": "BOOK_fa",
+   "fingerprint": "893dd57c3fa86967205e2b843ac3cded6b61552d",
+   "text_sha1": "36a8076c018dab99de428b69764a09b4c70dbbac",
+   "chars": 884542
+  },
+  {
+   "doc_id": "K.wikisource_pirnia_iran-e-bastan.fa",
+   "set": "BOOK_fa",
+   "fingerprint": "55e067bf47f7bb67ce6c21800a7922f0bb6afeed",
+   "text_sha1": "c89dc2ffcb85ed62aa741d3132c5a003c7a719f6",
+   "chars": 1123002
+  }
+ ],
+ "manifest_sha1": "cf74caccb4bec89c2e6f64e620cbbade49a6496b"
+}

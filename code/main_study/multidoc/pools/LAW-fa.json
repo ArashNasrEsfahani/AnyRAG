@@ -1,0 +1,109 @@
+{
+ "schema": "pool-v1",
+ "pool_id": "LAW-fa",
+ "corpus": "L",
+ "description": "datasets v2: whole LAW-fa pool (all documents, question-independent) for the v2 dev and test runs",
+ "derived_from": "independent",
+ "selection": "every document of the frozen set LAW_fa (corpus L); no selection",
+ "created": "2026-09-25T16:25:49",
+ "frozen_sets": {
+  "LAW_fa": {
+   "fingerprint": "3edec45a90802ec9b412cdbf668495bff7b45cd8",
+   "n_docs": 13
+  }
+ },
+ "docs": [
+  {
+   "doc_id": "L.wikisource_civil-code.fa",
+   "set": "LAW_fa",
+   "fingerprint": "604f23657b8269570ebf247e550381a8b24c89ca",
+   "text_sha1": "2996dcaf6d6d97ba24475cdf0320ab34696b74eb",
+   "chars": 217746
+  },
+  {
+   "doc_id": "L.wikisource_civil-service-employment-1345.fa",
+   "set": "LAW_fa",
+   "fingerprint": "48bfabc92245631bc1d2b72d0947948db84cd264",
+   "text_sha1": "0c160dab9ee93dc24be88b650530aa47145723f8",
+   "chars": 71158
+  },
+  {
+   "doc_id": "L.wikisource_commercial-code-1303.fa",
+   "set": "LAW_fa",
+   "fingerprint": "02154dd032d305793c3375595d87d0bed31f9091",
+   "text_sha1": "5bb4c70ed3821884d82afb36ab9e9c6153faacf8",
+   "chars": 104151
+  },
+  {
+   "doc_id": "L.wikisource_commercial-code-1311.fa",
+   "set": "LAW_fa",
+   "fingerprint": "c5354a1da151eb8bba5bc7f46e098e7d53893317",
+   "text_sha1": "acf3f292cb27e88e4e3d42f8dd1566870ed4cd8c",
+   "chars": 224893
+  },
+  {
+   "doc_id": "L.wikisource_constitution-1368.fa",
+   "set": "LAW_fa",
+   "fingerprint": "ae76f31e3ffea7a19106dd484c1aa3e16d1add73",
+   "text_sha1": "625074cc6bdd2477a2b1ff2a409eebb8ee615fb8",
+   "chars": 75276
+  },
+  {
+   "doc_id": "L.wikisource_cooperatives-1350.fa",
+   "set": "LAW_fa",
+   "fingerprint": "f6de9a404f20db10faab7a8dbcee6259b768c618",
+   "text_sha1": "9cc49a2ab2853098e4e477d138b1f8a6a168f3f2",
+   "chars": 58321
+  },
+  {
+   "doc_id": "L.wikisource_direct-taxes-1345.fa",
+   "set": "LAW_fa",
+   "fingerprint": "1c916128b1e011502d460cc10a0d41435e4719c8",
+   "text_sha1": "e997c7523b95272d9259d18e3b848f12f4658fb8",
+   "chars": 171437
+  },
+  {
+   "doc_id": "L.wikisource_direct-taxes-amendment-1351.fa",
+   "set": "LAW_fa",
+   "fingerprint": "3240b2108cefce47fcca145f59de13411f4d26e1",
+   "text_sha1": "cc45824a94f874968225a2bbb5ac9a10591c0f9e",
+   "chars": 48211
+  },
+  {
+   "doc_id": "L.wikisource_guild-system-amendment-1392.fa",
+   "set": "LAW_fa",
+   "fingerprint": "2dea1a67ba91f60b435823a2ddce7711c7194e43",
+   "text_sha1": "e272cde006d21abc384e9c8e08b5f4a7cb20b723",
+   "chars": 38185
+  },
+  {
+   "doc_id": "L.wikisource_press-bill-1334.fa",
+   "set": "LAW_fa",
+   "fingerprint": "8d0c01ffc856c47fca70bcd8cf9a5e15f44ae326",
+   "text_sha1": "c68c232f01544bfe7f6a80fcc231187eeccc0536",
+   "chars": 22848
+  },
+  {
+   "doc_id": "L.wikisource_press-law-1364.fa",
+   "set": "LAW_fa",
+   "fingerprint": "57cb012d2718ee49ac854945dd30bc504008a5da",
+   "text_sha1": "b9d7acc9b4801cb7e4f9c5220dde776c233720b4",
+   "chars": 15381
+  },
+  {
+   "doc_id": "L.wikisource_registration-of-deeds-1310.fa",
+   "set": "LAW_fa",
+   "fingerprint": "cf78ecbf9d1af2aa8ba1e43fa86b72e20a656a82",
+   "text_sha1": "8d372a4cc876a860e9f14bb7cefd8af9074eff3b",
+   "chars": 77588
+  },
+  {
+   "doc_id": "L.wikisource_social-security-1354.fa",
+   "set": "LAW_fa",
+   "fingerprint": "76fc70ccc01615a87107a7456cee47f11ee530d3",
+   "text_sha1": "d02aea577c2519adc59285dbe0d9f64c71e938b5",
+   "chars": 57947
+  }
+ ],
+ "manifest_sha1": "dfa068f3072805eef102b5f90b2e495795bfc18e"
+}

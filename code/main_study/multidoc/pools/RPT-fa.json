@@ -1,0 +1,697 @@
+{
+ "schema": "pool-v1",
+ "pool_id": "RPT-fa",
+ "corpus": "C",
+ "description": "datasets v2: whole RPT-fa pool (all documents, question-independent) for the v2 dev and test runs",
+ "derived_from": "independent",
+ "selection": "every document of the frozen set C (corpus C); no selection",
+ "created": "2026-09-25T16:25:48",
+ "frozen_sets": {
+  "C": {
+   "fingerprint": "69b1090af572e3f7ddb13b5af1ecd5373a978fbe",
+   "n_docs": 97
+  }
+ },
+ "docs": [
+  {
+   "doc_id": "C.achareh_eight-year-report_1396-1403.fa",
+   "set": "C",
+   "fingerprint": "8b241be9d26b2b6dfbc7290430ebfb21d68ea113",
+   "text_sha1": "aec1dfcc20eb5399e7977c5e49691e2f064ae6f7",
+   "chars": 61422
+  },
+  {
+   "doc_id": "C.alibaba_airline-performance-report_1397.fa",
+   "set": "C",
+   "fingerprint": "724cdd9751ab4db5bd4078d1447823e306f7c452",
+   "text_sha1": "3b46c77bf5dcdfaa34d15a72bad398f0d61ce185",
+   "chars": 3261
+  },
+  {
+   "doc_id": "C.alibaba_annual-report_1399.fa",
+   "set": "C",
+   "fingerprint": "8f8ae5272ff4123f81cac52aabc0e5fcb2c76b86",
+   "text_sha1": "414b09730fd4607dfa8573727228242a329a730c",
+   "chars": 21318
+  },
+  {
+   "doc_id": "C.alibaba_annual-report_1401.fa",
+   "set": "C",
+   "fingerprint": "7bb6d3c221ff73f1943907435a040bfefad82828",
+   "text_sha1": "e8650fb285130f0779fe1af22e39a74306734404",
+   "chars": 26507
+  },
+  {
+   "doc_id": "C.alibaba_travel-behavior-report-q2-q3_1399.fa",
+   "set": "C",
+   "fingerprint": "8b4af225a6a3312ae4234192372b1ed40669a7d4",
+   "text_sha1": "57bb85fc6ad3f69d292ecb53e7c17f48306148a4",
+   "chars": 12968
+  },
+  {
+   "doc_id": "C.bitestan_annual-report_1399.fa",
+   "set": "C",
+   "fingerprint": "49065567f034513603b7a89ee14fc85c5236eb88",
+   "text_sha1": "3edf9a76b664e0dda13c73e75e5b2dfd8edcf8bd",
+   "chars": 25780
+  },
+  {
+   "doc_id": "C.bitestan_annual-report_1400.fa",
+   "set": "C",
+   "fingerprint": "f22348f5bd6d35c50fe2730033efc605cbb8e5e8",
+   "text_sha1": "b0f0f08470bf60b11da5eed6f2ed95e5e50416c5",
+   "chars": 21444
+  },
+  {
+   "doc_id": "C.cafebazaar_ads-report_1399.fa",
+   "set": "C",
+   "fingerprint": "446ef47c11cc6f24ebeb36ae1d17b152570840b6",
+   "text_sha1": "a9888fee9c225fe438f849f048e35982d0dbe2bf",
+   "chars": 12763
+  },
+  {
+   "doc_id": "C.cafebazaar_ads-report_1400.fa",
+   "set": "C",
+   "fingerprint": "2319188e82a14e7350b5a3d69ae90a6df1e00b4e",
+   "text_sha1": "e6b829aac2ea787febfb620a9cafcee3fe40c5a0",
+   "chars": 7523
+  },
+  {
+   "doc_id": "C.cafebazaar_annual-report_1397.fa",
+   "set": "C",
+   "fingerprint": "db9521fdf02bac86df600d701c843226b9a18fd0",
+   "text_sha1": "5dba333d8be78cab2b7df000d4323cd1ecfaf42d",
+   "chars": 22287
+  },
+  {
+   "doc_id": "C.cafebazaar_annual-report_1398.fa",
+   "set": "C",
+   "fingerprint": "3edc7046b1becb66144845d8affdbfc99168ba5a",
+   "text_sha1": "0d8850fd00e1505257dc5d09497c42a5ff5eb8e0",
+   "chars": 60539
+  },
+  {
+   "doc_id": "C.cafebazaar_annual-report_1399.fa",
+   "set": "C",
+   "fingerprint": "c7f375cc5879d542a5e6a8fda6b5063079b94ad9",
+   "text_sha1": "ee2d121f3fa585b5c710b02181cb6a3519b4c6cd",
+   "chars": 18490
+  },
+  {
+   "doc_id": "C.cafebazaar_annual-report_1401.fa",
+   "set": "C",
+   "fingerprint": "fdc4b7c9a0c5c8f53eff6c7e918a0f9acde59fe5",
+   "text_sha1": "916b41dde4f3c22792a344250ff97c41f252ebc3",
+   "chars": 3652
+  },
+  {
+   "doc_id": "C.dataak_annual-report_1403.fa",
+   "set": "C",
+   "fingerprint": "f1d6cb2ada74e4b09b0e32ba6e4af685942684dc",
+   "text_sha1": "01f091541f9138b9a7ca4633ef36a9aa3891714d",
+   "chars": 28241
+  },
+  {
+   "doc_id": "C.dataak_annual-report_1404.fa",
+   "set": "C",
+   "fingerprint": "343fb9856b3b66db7f123028704b34b346df1510",
+   "text_sha1": "8b3c6fd7fd80708b9a23f90103d5494359e23fc0",
+   "chars": 28792
+  },
+  {
+   "doc_id": "C.deema_half-year-report-h1_1399.fa",
+   "set": "C",
+   "fingerprint": "9d90e819efab9c7418a04eb70793018011cb2e40",
+   "text_sha1": "df2fce48405ad01ee03a1868aed05bb70167b599",
+   "chars": 5596
+  },
+  {
+   "doc_id": "C.derakcloud_annual-report_1399.fa",
+   "set": "C",
+   "fingerprint": "faaa170d7bb5f6e675031234f4f09369f2a42798",
+   "text_sha1": "828f38f395d2ba448316f102bcff6d9bd98ed183",
+   "chars": 7044
+  },
+  {
+   "doc_id": "C.derakcloud_annual-report_1401.fa",
+   "set": "C",
+   "fingerprint": "be2bade35348945689d3cf74da2b54dd8267d9de",
+   "text_sha1": "ac68e4fefe91f498a1a4f55f513ec87705ad0f9e",
+   "chars": 15865
+  },
+  {
+   "doc_id": "C.dezhino_ad-fraud-report_1401.fa",
+   "set": "C",
+   "fingerprint": "27732bc709f93cfac0c602e9530436f421a119e0",
+   "text_sha1": "53ba1c9f0a939e33266f23103e3f86cf44577196",
+   "chars": 22922
+  },
+  {
+   "doc_id": "C.dezhino_ad-performance-report_1403.fa",
+   "set": "C",
+   "fingerprint": "c2f9c7f19521eb4ff38756c465a3e06dea4fab5b",
+   "text_sha1": "42686cc61c10003a9b07375548ac607b86c8fac9",
+   "chars": 67215
+  },
+  {
+   "doc_id": "C.digikala_annual-report_1399.fa",
+   "set": "C",
+   "fingerprint": "e8defaeeab435391c592ae960eaba54705f93907",
+   "text_sha1": "62b22ab4163ae3f0aefec65d5dd8e11fcbf46f3d",
+   "chars": 82311
+  },
+  {
+   "doc_id": "C.digikala_annual-report_1402.fa",
+   "set": "C",
+   "fingerprint": "592b5f959693bbaaf392869aa738a9f2faf46bd1",
+   "text_sha1": "78445c0796f00249f34e37d97f1580e4d25382fe",
+   "chars": 178537
+  },
+  {
+   "doc_id": "C.digikala_annual-report_1403.fa",
+   "set": "C",
+   "fingerprint": "80614a4c09f5244efeaf4806ca7b09fd1960d11f",
+   "text_sha1": "5ae22409a7e49f89bc6201ca692981cafe7792b1",
+   "chars": 151042
+  },
+  {
+   "doc_id": "C.digikala_book-report-h1_1400.fa",
+   "set": "C",
+   "fingerprint": "dc056b3257d4f97614e9ecc037a8a2d4dcf5e894",
+   "text_sha1": "65d8b8600f0d94e31dff721fbade76e5d764837b",
+   "chars": 20590
+  },
+  {
+   "doc_id": "C.digikala_human-capital-report-h1_1400.fa",
+   "set": "C",
+   "fingerprint": "45078847cb68545fb43033aba84e6cfb79abcf8d",
+   "text_sha1": "c8ce98e55aa2902e469edf4bfd8e5fbde9306054",
+   "chars": 63125
+  },
+  {
+   "doc_id": "C.digikala_human-capital-report_1399.fa",
+   "set": "C",
+   "fingerprint": "e3700beba525228cc427809cb474a154c84a77d2",
+   "text_sha1": "97d33571d5f3dedd59b40db118c5e053e83905f0",
+   "chars": 92382
+  },
+  {
+   "doc_id": "C.digipay_annual-report_1400.fa",
+   "set": "C",
+   "fingerprint": "190e07c9632c2bb5d1ac7ce9ee8364fda79dcd1b",
+   "text_sha1": "b0ee12c20e7e9524aad44471c8d4d7c084535077",
+   "chars": 32572
+  },
+  {
+   "doc_id": "C.divar_annual-report_1397.fa",
+   "set": "C",
+   "fingerprint": "f04b781619c879abac85ffccf204eb416a6eb581",
+   "text_sha1": "6d93275e8820bdfd5465c8e0a0e015e3507cecd9",
+   "chars": 29865
+  },
+  {
+   "doc_id": "C.divar_annual-report_1398.fa",
+   "set": "C",
+   "fingerprint": "f60c9c98e119fc184ee84e641946b2dcc55eddd4",
+   "text_sha1": "971520e415212dc6d766449914ff2e474a3ff21f",
+   "chars": 15502
+  },
+  {
+   "doc_id": "C.divar_annual-report_1399.fa",
+   "set": "C",
+   "fingerprint": "bbb939fec79a8213d299eacd42ea713a9beb9955",
+   "text_sha1": "c2dab823cb8cb06dc77bc021c9134d99a65c206e",
+   "chars": 77645
+  },
+  {
+   "doc_id": "C.divar_annual-report_1400.fa",
+   "set": "C",
+   "fingerprint": "573c90f85c6dc9e909ea536bababc0e9aa58186d",
+   "text_sha1": "81aca9ab868e6816eb3e82a676671ce51fd635e4",
+   "chars": 14926
+  },
+  {
+   "doc_id": "C.divar_labor-market-report_1399.fa",
+   "set": "C",
+   "fingerprint": "67a71f9073685f1d8f05dc230210d572fa6a15ef",
+   "text_sha1": "56e9595ac496196cc64815d5f5cfa441587024da",
+   "chars": 15374
+  },
+  {
+   "doc_id": "C.filimo_statistical-report_1397.fa",
+   "set": "C",
+   "fingerprint": "c90a88a88b8f93cf36b8399ad3195603ffaf1564",
+   "text_sha1": "a135d7daaf0ea74e9f2b01037380be53bacf61ab",
+   "chars": 9688
+  },
+  {
+   "doc_id": "C.flytoday_annual-report_1403.fa",
+   "set": "C",
+   "fingerprint": "900668f3065b79ae994a208ce27e68fa16c936d1",
+   "text_sha1": "f7b9251f2c07e405deaecefc63286e71e706fbe7",
+   "chars": 24470
+  },
+  {
+   "doc_id": "C.ilia_what-iranians-want-from-financial-services_1399.fa",
+   "set": "C",
+   "fingerprint": "c52c2c1ce3c051b4a82d551f999f54f4150ead92",
+   "text_sha1": "34d22e7908c5100b09ac422c4b0f2f41a09deed0",
+   "chars": 44079
+  },
+  {
+   "doc_id": "C.irancell_sustainability-report_1399.fa",
+   "set": "C",
+   "fingerprint": "fe82d3851873a308a4330eecb966537cd754e73a",
+   "text_sha1": "5efafb7ceec076963e3f07072f202a2a17b9b11f",
+   "chars": 147451
+  },
+  {
+   "doc_id": "C.irancell_sustainability-report_1400.fa",
+   "set": "C",
+   "fingerprint": "1f231c6104548ba212641e01062b8848de93ee91",
+   "text_sha1": "d6c088296bf95c460474135be53ea8ae19189ca7",
+   "chars": 105124
+  },
+  {
+   "doc_id": "C.irancell_sustainability-report_1401.fa",
+   "set": "C",
+   "fingerprint": "53391ff080c8286ba7c0b1e9efad60dd0f904564",
+   "text_sha1": "fdce303f5f82b0514fe140074981506e56deb528",
+   "chars": 129989
+  },
+  {
+   "doc_id": "C.irancell_sustainability-report_1402.fa",
+   "set": "C",
+   "fingerprint": "d99d72bcbfde347a26563d3a5f9bde8e348d0833",
+   "text_sha1": "17b78df43d7e46965e017a880ff5e3915ca63b64",
+   "chars": 122538
+  },
+  {
+   "doc_id": "C.irancell_sustainability-report_1403.fa",
+   "set": "C",
+   "fingerprint": "6acb5c6c08c1431522f46a917b5d95a5e57d3e79",
+   "text_sha1": "718bcd6a8b2a1b7605e18d13a6d86c9f99e83c89",
+   "chars": 198439
+  },
+  {
+   "doc_id": "C.irvc_vc-annual-report_1398.fa",
+   "set": "C",
+   "fingerprint": "a78ce4bfac2715fa0f571e4e2a780b8286925366",
+   "text_sha1": "59f79da1d637e346cc33ac26edb5960b36cf8753",
+   "chars": 182743
+  },
+  {
+   "doc_id": "C.irvc_vc-annual-report_1399.fa",
+   "set": "C",
+   "fingerprint": "401f167659ae3315e71d5ccff4fee33df5d8b64e",
+   "text_sha1": "acb5ada8c8101e6c36e51c3cf5292ce8fde8eae7",
+   "chars": 23683
+  },
+  {
+   "doc_id": "C.irvc_vc-annual-report_1400.fa",
+   "set": "C",
+   "fingerprint": "becf28b6037ce651a72bbb086cde4dc01d59402f",
+   "text_sha1": "10ea9fefe4ec0cc080e0697c23e3dc9b8015d02f",
+   "chars": 61697
+  },
+  {
+   "doc_id": "C.irvc_vc-annual-report_1402.fa",
+   "set": "C",
+   "fingerprint": "914aa8a2448ca6a25b7070c3be45bc7e3ee81765",
+   "text_sha1": "e2b3e69b007b0691e9f2f018b283acf5c9376b82",
+   "chars": 42628
+  },
+  {
+   "doc_id": "C.irvc_vc-annual-report_1403.fa",
+   "set": "C",
+   "fingerprint": "d04d8c91fe8b5d7ed6673a6b31a39ab398b0f87f",
+   "text_sha1": "039a13338a8d698d8eaef93f5ca537a1a5717263",
+   "chars": 376360
+  },
+  {
+   "doc_id": "C.jabama_annual-report_1401.fa",
+   "set": "C",
+   "fingerprint": "34c30dc0e1d39fb7dee4621c4f390abe7e33052c",
+   "text_sha1": "8a2a0975d246d1f58df952058ee724864a4ae1aa",
+   "chars": 45061
+  },
+  {
+   "doc_id": "C.jabama_annual-report_1402.fa",
+   "set": "C",
+   "fingerprint": "47e1f4503cac2d51a026677abfea5e129945be75",
+   "text_sha1": "7ce9cb2f7c24ae3456fa6a5cc9e070b8d9d9e53a",
+   "chars": 36357
+  },
+  {
+   "doc_id": "C.jabama_annual-report_1403.fa",
+   "set": "C",
+   "fingerprint": "a7b4764e8e22336e2723829b2f2337b08ec76a16",
+   "text_sha1": "c156b5313cca5010e5c4345174e8aabfa10dcb21",
+   "chars": 73747
+  },
+  {
+   "doc_id": "C.karnameh_annual-report_1401.fa",
+   "set": "C",
+   "fingerprint": "e2b033b0643a7e7465aab52bc3ea8f9cfdd947e8",
+   "text_sha1": "8dc742c0957c4cdb17f26a83fad7284d5bea7d42",
+   "chars": 23431
+  },
+  {
+   "doc_id": "C.karnameh_annual-report_1402.fa",
+   "set": "C",
+   "fingerprint": "3cde5577e800fa4a98edfa09c64167d3f5eeb033",
+   "text_sha1": "97cfc499686902fcc11f09ce202e0f6b9feb63fc",
+   "chars": 19796
+  },
+  {
+   "doc_id": "C.khanoumi_annual-report_1403.fa",
+   "set": "C",
+   "fingerprint": "b99162f4cf1729e1aa607c68f99abbe1771f42b0",
+   "text_sha1": "34829c0193d03093e6af18c012d2530e55278262",
+   "chars": 30844
+  },
+  {
+   "doc_id": "C.khanoumi_annual-report_1404.fa",
+   "set": "C",
+   "fingerprint": "76ddbe699631a0b09255c1b0fbf75030be71cd45",
+   "text_sha1": "2333a9193d8881d21d933b9030e814b4b9a47243",
+   "chars": 68801
+  },
+  {
+   "doc_id": "C.maxholding_adtech-report_1403.fa",
+   "set": "C",
+   "fingerprint": "61ff6089cef856598ee0ecd7af3f8b8826518da0",
+   "text_sha1": "0e558b9f3babdf8df3cd316838ae9bc1d22a6ee7",
+   "chars": 165976
+  },
+  {
+   "doc_id": "C.mci_financial-statements_1401.fa",
+   "set": "C",
+   "fingerprint": "0ca1cf5a404cc5daac7c318dcf14eadcee51dc96",
+   "text_sha1": "bc59088f53ffe8613aaa303572b1030a4f61be34",
+   "chars": 140873
+  },
+  {
+   "doc_id": "C.mci_management-interpretive-report_1401.fa",
+   "set": "C",
+   "fingerprint": "ef0211cc0b3ba33bbfc4c9e6ab3e77d4939feb10",
+   "text_sha1": "4a528113f991ba103c2c5df92a353e27d1cd4448",
+   "chars": 58657
+  },
+  {
+   "doc_id": "C.meligold_annual-report_1404.fa",
+   "set": "C",
+   "fingerprint": "205616f79d0fd63caebfa7ad0986ba1a158ca78e",
+   "text_sha1": "6ea6958f9d7aa6900f4d845a08495cffe0e0aeb6",
+   "chars": 14733
+  },
+  {
+   "doc_id": "C.melkradar_real-estate-report_1398.fa",
+   "set": "C",
+   "fingerprint": "dae3929fc82059d41c19327ed4fa3a72e6a5b18b",
+   "text_sha1": "31aa13d7348517eafae46c1ac8882f251d124c36",
+   "chars": 54317
+  },
+  {
+   "doc_id": "C.metrix_annual-report_1399.fa",
+   "set": "C",
+   "fingerprint": "dded78e8866b27bf86259a24f9db1d3385805b9a",
+   "text_sha1": "98f39533c6b90a2c2bc2e97892f6f2bea4c17397",
+   "chars": 15840
+  },
+  {
+   "doc_id": "C.myket_annual-report_1403.fa",
+   "set": "C",
+   "fingerprint": "e028e595332fc6b6618a6164e1f9fa480bdc1504",
+   "text_sha1": "c6b27843720e09091b03eac38b997f6026dfe614",
+   "chars": 31627
+  },
+  {
+   "doc_id": "C.najva_annual-report_1398.fa",
+   "set": "C",
+   "fingerprint": "e0cfa77943e0692e10f046780aee9319972b248a",
+   "text_sha1": "0ec7705229bdf6385557dfb3acc95b1314edeef1",
+   "chars": 9747
+  },
+  {
+   "doc_id": "C.najva_annual-report_1399.fa",
+   "set": "C",
+   "fingerprint": "a0e29dc8c722486ce7369230fdf16b0dc3fc4868",
+   "text_sha1": "c4fded12098a4bc0759f6d660148969c48abd798",
+   "chars": 5182
+  },
+  {
+   "doc_id": "C.nobitex_annual-report_2021.fa",
+   "set": "C",
+   "fingerprint": "0b48eec315ed4449e6ec59ca38d82461dc63e17e",
+   "text_sha1": "eaac2af0cd1e71d600656a0ab89841b90ee736fa",
+   "chars": 65561
+  },
+  {
+   "doc_id": "C.nobitex_annual-report_2022.fa",
+   "set": "C",
+   "fingerprint": "256cf6415cc2b714fa51e757b0b881197fb46fc0",
+   "text_sha1": "8671a71cd73b17222600a671c2f41e3184dfe1b6",
+   "chars": 90900
+  },
+  {
+   "doc_id": "C.nobitex_biennial-report_2024-2025.fa",
+   "set": "C",
+   "fingerprint": "e602f36e60c9a9f5381d10c182b8a441b464d83e",
+   "text_sha1": "0ad3916a538adf4f97b4cc74a989ca0959efd381",
+   "chars": 34412
+  },
+  {
+   "doc_id": "C.okala_annual-report_1402.fa",
+   "set": "C",
+   "fingerprint": "86e72f1fcfd8811aa16a45f4888e42628b057032",
+   "text_sha1": "c14c897d90b55243247cb8e2377833e9c855fed7",
+   "chars": 12217
+  },
+  {
+   "doc_id": "C.payman_direct-debit-annual-report_1402.fa",
+   "set": "C",
+   "fingerprint": "5b9d5ceec1211d051d3fd0276acc0a74bc330644",
+   "text_sha1": "83d86e7e94284098621bf47e7d24a4953135411e",
+   "chars": 14657
+  },
+  {
+   "doc_id": "C.podro_annual-report_1400.fa",
+   "set": "C",
+   "fingerprint": "55f16d580b9313a08baecf5066096f56236ceafa",
+   "text_sha1": "9471e7c890599664d5e0526ebd898cc47eeb24c3",
+   "chars": 3992
+  },
+  {
+   "doc_id": "C.podro_statistical-report_1401.fa",
+   "set": "C",
+   "fingerprint": "f6ff9f1c4937d5c67d1ba68f47e3d2f69f2d01ca",
+   "text_sha1": "cee3ba757dab52d6b34af9afa716cc1a2cf5fa70",
+   "chars": 3839
+  },
+  {
+   "doc_id": "C.shaparak_annual-economic-report_1401.fa",
+   "set": "C",
+   "fingerprint": "055dac836948c5fe6b8429596cd073ceb8154f77",
+   "text_sha1": "5f04c2fd67864877845d3e751bca408adc3d914f",
+   "chars": 169835
+  },
+  {
+   "doc_id": "C.sheypoor_car-market-quarterly-report-spring_1399.fa",
+   "set": "C",
+   "fingerprint": "a09596dbcbe5ff7654ee8711f5be125c4c5bcd3a",
+   "text_sha1": "6b67d2e90d5b7c59699b3323bdac29bfe52894b8",
+   "chars": 4535
+  },
+  {
+   "doc_id": "C.sheypoor_real-estate-quarterly-report-autumn_1399.fa",
+   "set": "C",
+   "fingerprint": "b76e8d2ae4d470346e9093e9d7bd5f5386fd565f",
+   "text_sha1": "f22b91737b7882864862e70a41128d02078629f0",
+   "chars": 3933
+  },
+  {
+   "doc_id": "C.sheypoor_real-estate-report-h1_1400.fa",
+   "set": "C",
+   "fingerprint": "55a114d2605ed96fb1b66d076b432e2cc26beb6f",
+   "text_sha1": "7f8daa6d098849a5abb664d564d3a4470961c72a",
+   "chars": 31571
+  },
+  {
+   "doc_id": "C.snapp_annual-report_1398.fa",
+   "set": "C",
+   "fingerprint": "6fb1fa9838ce7518de686af7c38126c3536033f5",
+   "text_sha1": "6dcc10df454a269822cdbb2902d9b73d0898fb1f",
+   "chars": 16916
+  },
+  {
+   "doc_id": "C.snapp_annual-report_1399.fa",
+   "set": "C",
+   "fingerprint": "3e280e2c6d5b0265f0562d8847a9ddef9081a8d8",
+   "text_sha1": "9556dd4969065253cc2733e60fc5639979cd1220",
+   "chars": 17241
+  },
+  {
+   "doc_id": "C.snapp_annual-report_1400.fa",
+   "set": "C",
+   "fingerprint": "04a194b6c4482bca7df615a453b7152d96affb52",
+   "text_sha1": "8f62664a2cb8f7a2a9ede9d0cceb911431fc05aa",
+   "chars": 78328
+  },
+  {
+   "doc_id": "C.snapp_annual-report_1401.fa",
+   "set": "C",
+   "fingerprint": "39ff1a89fb786c0fa128932fdb2dad6651dbfa68",
+   "text_sha1": "3511c1ff32f94a2fd1d4f86a5e32389b3bd06975",
+   "chars": 60288
+  },
+  {
+   "doc_id": "C.snapp_annual-report_1402.fa",
+   "set": "C",
+   "fingerprint": "ae181e41e796795f9b7b1d7272e9f74ccc1f6381",
+   "text_sha1": "751b80457f70fe586a7f8c9f95aae167dc926759",
+   "chars": 78721
+  },
+  {
+   "doc_id": "C.snapp_annual-report_1403.fa",
+   "set": "C",
+   "fingerprint": "e2d13dcef2656528c7ec218b1cb8504d06809ca2",
+   "text_sha1": "3026f2636754c75e6777069ea534d3051af310ea",
+   "chars": 98752
+  },
+  {
+   "doc_id": "C.snapp_annual-report_1404.fa",
+   "set": "C",
+   "fingerprint": "9ef128775d9a2bd4e88c0f35397e41dfeeed56f7",
+   "text_sha1": "79fd136ad7aad6779d7a773073bf5a3fa27b2761",
+   "chars": 111267
+  },
+  {
+   "doc_id": "C.snapptrip_performance-report-covid_1398-1400.fa",
+   "set": "C",
+   "fingerprint": "0b08132675bfdf996303978fb6d0dd9c6cfc0ea6",
+   "text_sha1": "6b1900160f3601e7165aa4128ee45e1a2c93c6f1",
+   "chars": 17268
+  },
+  {
+   "doc_id": "C.taline_annual-report_1403.fa",
+   "set": "C",
+   "fingerprint": "9b1fb4df33abbb036ea37bd36fd579f58e3332d6",
+   "text_sha1": "89fc27031fd478b6aa318bbd917aa4e4e5e44f38",
+   "chars": 11949
+  },
+  {
+   "doc_id": "C.tapsell_annual-report_1397.fa",
+   "set": "C",
+   "fingerprint": "1a0392b405fea934589a01ad0c075d5677d56691",
+   "text_sha1": "ba01fe950bb5b67905e60297786ab363e7705a4c",
+   "chars": 2584
+  },
+  {
+   "doc_id": "C.tapsell_annual-report_1398.fa",
+   "set": "C",
+   "fingerprint": "f61b3d01cd1397b9bb4930e0906d56ea3a107cd3",
+   "text_sha1": "4afdeeb0531c9d0190982f3ffa40ffd40c436d52",
+   "chars": 7151
+  },
+  {
+   "doc_id": "C.tapsell_annual-report_1399.fa",
+   "set": "C",
+   "fingerprint": "ac875b5326fab66fead1b5bd371bc943b35fccf3",
+   "text_sha1": "2fe0e773b8d3c925647c7a5bd0725ac644928f25",
+   "chars": 10955
+  },
+  {
+   "doc_id": "C.tapsell_annual-report_1401.fa",
+   "set": "C",
+   "fingerprint": "d2255737cb24b99bb94c3583251bbcdabaf586cd",
+   "text_sha1": "c540e7d8392bf086f76790468beafab1ed20275e",
+   "chars": 9143
+  },
+  {
+   "doc_id": "C.techrasa_instagram-shops-social-commerce_1401.fa",
+   "set": "C",
+   "fingerprint": "a206acc0ae5b048304f911e2e0aa0d4e7a849150",
+   "text_sha1": "f9b123d962c4071b3ccd4dd3effee49b9eef6426",
+   "chars": 38446
+  },
+  {
+   "doc_id": "C.techrasa_iran-startup-ecosystem-report_1400.fa",
+   "set": "C",
+   "fingerprint": "0276613ee6ce220bea2a38e084580dca234f615f",
+   "text_sha1": "f811607e75fe15a2d3755ba106f9be26e0e7ed20",
+   "chars": 24584
+  },
+  {
+   "doc_id": "C.tetherland_annual-report_1402.fa",
+   "set": "C",
+   "fingerprint": "50e2152b2ab45171d7e2adf84e00e3839696d858",
+   "text_sha1": "62e4c0614cc7010bcff76d7e342dcda3bf62c94e",
+   "chars": 7996
+  },
+  {
+   "doc_id": "C.tipax_annual-report_1400.fa",
+   "set": "C",
+   "fingerprint": "2b31b07138f543210fa1407ce5a0ffe73c86c56f",
+   "text_sha1": "43acc800165fd870360c0df744ee32f1cfc32add",
+   "chars": 33826
+  },
+  {
+   "doc_id": "C.tipax_annual-report_1401.fa",
+   "set": "C",
+   "fingerprint": "d426f9f05d1498c88ee2753e639f1db49d17fc41",
+   "text_sha1": "8f8a75c8a907499a7f966a899b82f8a066925ce5",
+   "chars": 30085
+  },
+  {
+   "doc_id": "C.tipax_annual-report_1403.fa",
+   "set": "C",
+   "fingerprint": "bb6c97268d78043dfd033f999b9893bc69565904",
+   "text_sha1": "824458890476e42c8ea3ae98923b1b1f41c5b8e2",
+   "chars": 23524
+  },
+  {
+   "doc_id": "C.trendix_ad-networks-market-share_1398.fa",
+   "set": "C",
+   "fingerprint": "b009b9bf4a9f7e20f47405bfcc9141f8a6961d7b",
+   "text_sha1": "1d880ac5fc3078b0f14fc0f3e0c5dca723df71f0",
+   "chars": 7733
+  },
+  {
+   "doc_id": "C.trendix_mobile-marketing-platforms_1398.fa",
+   "set": "C",
+   "fingerprint": "081a1448080bd91c7f3c2f2c8fcd33ee02faa589",
+   "text_sha1": "d1e31a5b6f9e46fa84012c35a4019699801d008c",
+   "chars": 5436
+  },
+  {
+   "doc_id": "C.triboon_annual-report_1399.fa",
+   "set": "C",
+   "fingerprint": "fe1f60be301f371a560e4bb006446e727dd53768",
+   "text_sha1": "22dee58a02d7a93fbf343e55457b8e5c46c39958",
+   "chars": 26215
+  },
+  {
+   "doc_id": "C.triboon_seo-report_1402.fa",
+   "set": "C",
+   "fingerprint": "7ae975ab826d0158624c8150d06b4287a5d83024",
+   "text_sha1": "6935dc38e51189aec782d754c64008f4ce464265",
+   "chars": 41804
+  },
+  {
+   "doc_id": "C.yektanet_annual-report_1397-1398.fa",
+   "set": "C",
+   "fingerprint": "5596ae9c1a7a78a4c7d46eb37992f6ad5265fe4a",
+   "text_sha1": "1cef1c03eb2c8e38c71a7aa6a354697dec299c23",
+   "chars": 7606
+  },
+  {
+   "doc_id": "C.yektanet_digital-marketing-report_1402.fa",
+   "set": "C",
+   "fingerprint": "1e66f67f1f58be4b834f1f27c6c2886a3d9c0bf0",
+   "text_sha1": "057f7ad45d47f88ad17d257f4dc551a5641e98d4",
+   "chars": 45470
+  }
+ ],
+ "manifest_sha1": "847a5510e08afdcff9ead61e5d3753801cb653b8"
+}

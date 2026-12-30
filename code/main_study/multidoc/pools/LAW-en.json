@@ -1,0 +1,88 @@
+{
+ "schema": "pool-v1",
+ "pool_id": "LAW-en",
+ "corpus": "L",
+ "description": "datasets v2: whole LAW-en pool (all documents, question-independent) for the v2 dev and test runs",
+ "derived_from": "independent",
+ "selection": "every document of the frozen set LAW_en (corpus L); no selection",
+ "created": "2026-09-25T16:25:49",
+ "frozen_sets": {
+  "LAW_en": {
+   "fingerprint": "b1170504a6caf01982757d74c4f42c24905051b2",
+   "n_docs": 10
+  }
+ },
+ "docs": [
+  {
+   "doc_id": "L.eurlex-32016R0679_gdpr.en",
+   "set": "LAW_en",
+   "fingerprint": "b749873a8d437f5321eb740059f7cdc934ebba2b",
+   "text_sha1": "1af62b2a885c6275727c74aaaa2d8f27b917d04e",
+   "chars": 350933
+  },
+  {
+   "doc_id": "L.eurlex-32022R0868_data-governance-act.en",
+   "set": "LAW_en",
+   "fingerprint": "9b8782d24c36a2ac7deaffa3253fbcc9c1426801",
+   "text_sha1": "52da96d7f8c756e53484f61cbfee4f4a7ece44d2",
+   "chars": 184892
+  },
+  {
+   "doc_id": "L.eurlex-32022R1925_dma.en",
+   "set": "LAW_en",
+   "fingerprint": "ec9cb3d18ecd746812bfcf731feb4eed92587f2d",
+   "text_sha1": "32b1ebc0065be359b9f792706cc797c0dc5be2c6",
+   "chars": 257810
+  },
+  {
+   "doc_id": "L.eurlex-32022R2065_dsa.en",
+   "set": "LAW_en",
+   "fingerprint": "54bcc1b17b9c9e2ee9823ef507e86b720a2fc4a1",
+   "text_sha1": "0f67d6c11b78baa79d4948826733f3bbc1d923ff",
+   "chars": 414799
+  },
+  {
+   "doc_id": "L.eurlex-32023R2854_data-act.en",
+   "set": "LAW_en",
+   "fingerprint": "483cd0f30b8e6776adec70dc6e2ec0c9374b28ff",
+   "text_sha1": "1ec6d256d8ac9a81b529bd11e9daedf344e6ae73",
+   "chars": 291465
+  },
+  {
+   "doc_id": "L.eurlex-32024R1689_ai-act.en",
+   "set": "LAW_en",
+   "fingerprint": "4d04f2c1461b9ab6ff7c6bf9e8c2d44220f67682",
+   "text_sha1": "d3c4115fc028fa7456e71339bf2d357032ac9adc",
+   "chars": 582624
+  },
+  {
+   "doc_id": "L.ukpga-2010-23_bribery-act.en",
+   "set": "LAW_en",
+   "fingerprint": "3fed10aa68cca0a557d59f5d97ce628d9a52c66b",
+   "text_sha1": "b8bd2be942cf08295e38fe6b99917ac53906727f",
+   "chars": 36047
+  },
+  {
+   "doc_id": "L.ukpga-2015-15_consumer-rights-act.en",
+   "set": "LAW_en",
+   "fingerprint": "9074a366610b78d25eef5ed962e4d88160fda2ed",
+   "text_sha1": "121b81f6ad4ef365e49b84720f5788614dcd90a5",
+   "chars": 377548
+  },
+  {
+   "doc_id": "L.ukpga-2015-30_modern-slavery-act.en",
+   "set": "LAW_en",
+   "fingerprint": "a5fd008cd2421d70f54ff341f56255377adaa321",
+   "text_sha1": "925cf7ac27ad051c3ed20f2a99278ef355428d7a",
+   "chars": 174430
+  },
+  {
+   "doc_id": "L.ukpga-2018-12_data-protection-act.en",
+   "set": "LAW_en",
+   "fingerprint": "8b56dd64ef59206e664c36c1b1d1329809d6bb5c",
+   "text_sha1": "f2ad62d0d905848b262c37bb15135253be84aa7c",
+   "chars": 852926
+  }
+ ],
+ "manifest_sha1": "dc6afa436672ddb75f8cc445e2d2104637b7cf83"
+}

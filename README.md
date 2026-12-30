@@ -2,43 +2,35 @@
 
 **Choose the best RAG for your project.**
 
-Code, benchmark and full results for the paper
-*What Reaches the Reader: A Comparison of Retrieval-Augmented Generation Setups in Persian and English*
-(Arash Nasr Esfahani, University of Tehran; journal manuscript in `paper_journal/`, arXiv ID to be added).
+Code, benchmark and results for the paper
+*What Reaches the Reader: A Controlled Evidence-Swap Study of Retrieval-Augmented Generation in Persian and English*
+(Arash Nasr Esfahani and Hedieh Sajedi, University of Tehran; manuscript in preparation).
 
 Project page: https://arashnasresfahani.github.io/AnyRAG/
 
 ## What the study found
 
-Retrieval-augmented generation offers many design choices, and most comparisons of them use English. We built a
-Persian-English benchmark (156 questions over natural company reports, non-fiction books and statutes, in three tiers:
-single fact, within-document integration, cross-document integration; with annotated gold evidence) and compared
-retrieval channels, chunk size, query rewriting, embedding models, reranking and LLM selection, evidence budgets and
-iterative search. Unless stated, numbers are for the primary reader (GLM-5.3-flash), the pinned judge (gpt-oss-120b)
-and the 90 answerable test questions.
+The benchmark has 478 questions on 155 Persian and English company reports, books and statutes. The evidence for each
+answerable question is marked. The **main study** (322 questions, 298 of them answerable) compares six setups with the
+same reader, GLM-5.3-flash:
 
-- **The confirmatory test was inconclusive.** A frozen, one-shot test of four pipelines (protocol fixed in advance)
-  failed its gate: the selection pipeline Lex-RAG (`LEX5B` in the code) answered 5 to 7 more questions than a
-  BM25+dense hybrid (HYBRID) and 0 to 3 fewer than a cross-encoder reranker (HR), and no pipeline separated from HR.
-  Under the symmetric human/machine merge HYBRID, HR, Lex-RAG and a SetR adaptation answer 71, 76, 76 and 78 of 90;
-  none of the selection pipelines is clearly better than HR.
-- **Everything else is post hoc** analysis of the same 90 answerable questions (see "Post hoc experiments" below).
-- **Answers are lost before the reader, not in it.** Given only the gold evidence, the reader answers 83 of 90. For 15
-  to 18 questions no complete evidence bundle reaches the top 40 candidates, and for 11 to 15 more it is dropped when
-  the evidence pack is built.
-- **Reranking or selection helps most at tight budgets.** Its value fades as the budget grows and plain hybrid
-  retrieval catches up, at several times the text. Iterative search has the best point estimate at about four times the
-  tokens, within noise of the reranker.
-- **Components.** Hybrid search beats either channel alone; 1,000-character chunks beat larger ones at a
-  6,000-character budget; query rewriting (HyDE, multi-query) and a second embedding model (multilingual-e5-large) do
-  not help.
-- **Persian and English.** Persian evidence costs 1.5 to 3 times the tokens per character. When a question is asked in
-  the other language, BM25 fails while dense retrieval holds.
-- **Power and robustness.** With 90 questions only differences of about 11 answers are detectable, and the order of the
-  middle pipelines changes with the judge, the reader draw and the review design. Every recommendation in the paper
-  therefore carries a confidence label; the suggested starting point is hybrid retrieval with a cross-encoder reranker.
-- An earlier human review that covered more of Lex-RAG's answers than the controls' produced a spurious significant
-  advantage; it is withdrawn and kept only as a superseded record (`results/test/superseded_asymmetric_review/`).
+| Setup | Correct answers (%) |
+|---|---|
+| Hybrid search | 48.7 |
+| Hybrid search and reranker (HR) | 53.9 |
+| Lex-RAG | 66.4 |
+| SetR, adapted | 68.1 |
+| HR with 15,500 characters | 72.5 |
+| Search agent, up to 15,500 characters | 77.7 |
+| No documents | 5.7 |
+
+- **The search agent leads HR by 24 points.** A human check suggests a smaller lead of 11 to 18 points.
+- **The gain of the reranker over hybrid search is about 5 points and is not established.**
+- **The evidence decides the answer.** Adding the missing passages gave 84% correct answers against 28% in the control.
+  Removing the needed passages gave 22% against 93%.
+
+The **first study** (156 questions, 90 answerable test questions) tested four pipelines once. Its test was inconclusive:
+Lex-RAG was not better than HR. The post hoc experiments below belong to this first study.
 
 ## Repository layout
 
@@ -54,6 +46,7 @@ code/
   corpus_build/        scripts that fetched / converted / registered the BOOK and LAW pools
   test_freeze/         the one-shot test: freeze_test.py, run_test.py (plan/run/replay/judge/status), index prebuild,
                        judge pin probe, parser replay
+  main_study/          the main study: runs, swap experiment, judges, analysis and human check, with a README
   posthoc/             the post hoc stream scripts (S1-S16, S5 cross-check), one folder per stream, with a README
   test_run/            helpers used during the test: report_test.py, cellstate.py, infra_cleanup.py, finish_todo.py,
                        launch.ps1, ollama_watchdog.ps1, reader_smoke.py, balance_check.py
@@ -86,16 +79,8 @@ results/
   posthoc/             the post hoc experiments of November 2026 (S1-S17, see below): RESULTS.md per stream,
                        results.json and tables, per-question runs, answers, judge verdicts, ledgers, checks
   RESULTS_REGISTRY.jsonl   one row per (set, arm, reader) result reported for the frozen test and dev
-paper_journal/         the main version of the paper: the Elsevier (elsarticle) journal manuscript. main.tex +
-                       preamble.tex + sections/j*.tex, supplementary.tex (supplementary material), main.pdf and
-                       supplementary.pdf, refs.bib, tables/, figures/ (with figures/data); analysis/: the same
-                       scripts as paper/analysis/ (revision_stats.py, fallback_table.py, figure_data.py,
-                       figure_data_posthoc.py, layout.py, prose and layout checks)
-paper/                 the earlier preprint version (ACL format), kept for reference: LaTeX sources and main.pdf;
-                       paper/analysis/: revision_stats.py (bounds, sign-test ranges, cluster bootstrap, reader
-                       nets, clipping, tokens), fallback_table.py (selector fallbacks by language and tier),
-                       figure_data.py and figure_data_posthoc.py (the data in paper/figures/data), layout.py (path
-                       resolution), and the prose and layout checking scripts used while editing
+paper_journal/, paper/ earlier versions of the manuscript, which cover the first study only; kept for their analysis
+                       scripts (paper/analysis/)
 skills/choose-rag/     an Agent Skill for Claude and OpenAI Codex that turns the paper's findings into a RAG
                        recommendation (see "Choose your RAG with Claude or Codex"); skills/choose-rag.zip is the
                        same folder zipped for upload to the Claude apps
@@ -241,23 +226,24 @@ lex7), the lex8 synthetic-question field (46 MB), the visualisation data dumps (
 ## Use of AI assistance
 
 This work used AI systems throughout, under the author's direction. Benchmark questions were authored by LLM agents
-(Claude) in separated roles, checked by a mechanical verifier and spot-checked by the author. Methods were co-designed
+(Claude) in separated roles, checked by a mechanical verifier and reviewed by people (see the note below). Methods were co-designed
 with AI assistants (Claude implementing, a GPT model reviewing as a critic). Experiments, analysis scripts and reports
 were executed by AI agents, with the author making every protocol decision. Evaluation used an LLM judge
-(gpt-oss-120b) with blinded human adjudication by the author of all four 6,000-character pipelines on the 30 machine-discordant test questions. The paper was drafted with AI
-assistance from the result files. See the paper's "Use of AI Assistance" section for details.
+(gpt-oss-120b) with blinded human adjudication by the author of all four 6,000-character pipelines on the 30 machine-discordant test questions. Claude models
+assisted in writing the paper. See the paper's "Use of AI Assistance" section for details.
+
+**Note on question review.** The frozen protocol mentions a spot check of 32 of the first 156 questions. In addition, two annotators, the first
+author and a native Persian speaker, reviewed all questions with their reference answers and evidence. No agreement
+score is available.
 
 ## Citation
 
 ```bibtex
-@misc{nasresfahani2026evidence,
-  title         = {What Reaches the Reader: A Comparison of Retrieval-Augmented Generation Setups in Persian and English},
-  author        = {Nasr Esfahani, Arash},
-  year          = {2026},
-  eprint        = {XXXX.XXXXX},
-  archivePrefix = {arXiv},
-  primaryClass  = {cs.CL},
-  note          = {Code and data: https://github.com/ArashNasrEsfahani/AnyRAG}
+@unpublished{nasresfahani2026reader,
+  title  = {What Reaches the Reader: A Controlled Evidence-Swap Study of Retrieval-Augmented Generation in Persian and English},
+  author = {Nasr Esfahani, Arash and Sajedi, Hedieh},
+  year   = {2026},
+  note   = {Manuscript in preparation}
 }
 ```
 
