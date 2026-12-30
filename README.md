@@ -11,7 +11,7 @@ Project page: https://arashnasresfahani.github.io/AnyRAG/
 ## What the study found
 
 The benchmark has 478 questions on 155 Persian and English company reports, books and statutes. The evidence for each
-answerable question is marked. The **main study** (322 questions, 298 of them answerable) compares six setups with the
+answerable question is marked. It has two sets. The **evaluation set** (322 questions, 298 of them answerable) compares six setups with the
 same reader, GLM-5.3-flash:
 
 | Setup | Correct answers (%) |
@@ -29,8 +29,9 @@ same reader, GLM-5.3-flash:
 - **The evidence decides the answer.** Adding the missing passages gave 84% correct answers against 28% in the control.
   Removing the needed passages gave 22% against 93%.
 
-The **first study** (156 questions, 90 answerable test questions) tested four pipelines once. Its test was inconclusive:
-Lex-RAG was not better than HR. The post hoc experiments below belong to this first study.
+The **exploration set** (156 questions, 90 answerable test questions) was used first, to test four pipelines once and to study
+many variants. The test was inconclusive:
+Lex-RAG was not better than HR. The post hoc experiments below belong to this set.
 
 ## Repository layout
 
@@ -46,7 +47,7 @@ code/
   corpus_build/        scripts that fetched / converted / registered the BOOK and LAW pools
   test_freeze/         the one-shot test: freeze_test.py, run_test.py (plan/run/replay/judge/status), index prebuild,
                        judge pin probe, parser replay
-  main_study/          the main study: runs, swap experiment, judges, analysis and human check, with a README
+  main_study/          the evaluation set: runs, swap experiment, judges, analysis and human check, with a README
   posthoc/             the post hoc stream scripts (S1-S16, S5 cross-check), one folder per stream, with a README
   test_run/            helpers used during the test: report_test.py, cellstate.py, infra_cleanup.py, finish_todo.py,
                        launch.ps1, ollama_watchdog.ps1, reader_smoke.py, balance_check.py
@@ -79,7 +80,7 @@ results/
   posthoc/             the post hoc experiments of November 2026 (S1-S17, see below): RESULTS.md per stream,
                        results.json and tables, per-question runs, answers, judge verdicts, ledgers, checks
   RESULTS_REGISTRY.jsonl   one row per (set, arm, reader) result reported for the frozen test and dev
-paper_journal/, paper/ earlier versions of the manuscript, which cover the first study only; kept for their analysis
+paper_journal/, paper/ earlier versions of the manuscript, which cover the exploration set only; kept for their analysis
                        scripts (paper/analysis/)
 skills/choose-rag/     an Agent Skill for Claude and OpenAI Codex that turns the paper's findings into a RAG
                        recommendation (see "Choose your RAG with Claude or Codex"); skills/choose-rag.zip is the

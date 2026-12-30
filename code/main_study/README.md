@@ -1,4 +1,4 @@
-# Code of the main study (322 questions, run on 25 and 26 December 2026)
+# Code for the evaluation set (322 questions, run on 25 and 26 December 2026)
 
 These are the scripts as they ran. The planned analysis is in `ANALYSIS_PLAN_V3.md`; it was fixed before the first run
 and was not registered publicly. The questions are in
