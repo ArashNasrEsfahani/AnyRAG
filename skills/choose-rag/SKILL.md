@@ -6,7 +6,7 @@ description: Recommends a retrieval-augmented generation (RAG) setup for the use
 # choose-rag
 
 Help the user pick a RAG setup for their project using the evidence of one study:
-*What Reaches the Reader: A Comparison of Retrieval-Augmented Generation Setups in Persian and English*
+*Don't Blame the Reader: A Controlled Study of How Retrieved Evidence Decides RAG Answers*
 (Arash Nasr Esfahani, University of Tehran, in preparation). The study compared retrieval channels, chunk
 sizes, rerankers, LLM selection, evidence budgets, query rewriting, embedding models and search agents on
 natural Persian and English documents, at fixed evidence budgets.

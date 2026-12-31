@@ -3,7 +3,7 @@
 **Choose the best RAG for your project.**
 
 Code, benchmark and results for the paper
-*What Reaches the Reader: A Controlled Evidence-Swap Study of Retrieval-Augmented Generation in Persian and English*
+*Don't Blame the Reader: A Controlled Study of How Retrieved Evidence Decides RAG Answers*
 (Arash Nasr Esfahani and Hedieh Sajedi, University of Tehran; manuscript in preparation).
 
 Project page: https://arashnasresfahani.github.io/AnyRAG/
@@ -241,7 +241,7 @@ score is available.
 
 ```bibtex
 @unpublished{nasresfahani2026reader,
-  title  = {What Reaches the Reader: A Controlled Evidence-Swap Study of Retrieval-Augmented Generation in Persian and English},
+  title  = {Don't Blame the Reader: A Controlled Study of How Retrieved Evidence Decides RAG Answers},
   author = {Nasr Esfahani, Arash and Sajedi, Hedieh},
   year   = {2026},
   note   = {Manuscript in preparation}
