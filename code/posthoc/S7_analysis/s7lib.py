@@ -280,7 +280,7 @@ def gold_reach(q, msgs):
 
 
 # ------------------------------------------------------------------------------------------------ statistics
-SRC = ROOT / "paper" / "analysis" / "revision_stats.py"
+SRC = ROOT / "code" / "analysis" / "revision_stats.py"
 _tree = ast.parse(SRC.read_text(encoding="utf-8"))
 _want = {"find", "sign_p", "diff_vectors", "sign_range", "boot_mean", "compare"}
 _mod = ast.Module(body=[n for n in _tree.body if isinstance(n, ast.FunctionDef) and n.name in _want], type_ignores=[])

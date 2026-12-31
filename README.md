@@ -48,6 +48,7 @@ code/
   test_freeze/         the one-shot test: freeze_test.py, run_test.py (plan/run/replay/judge/status), index prebuild,
                        judge pin probe, parser replay
   main_study/          the evaluation set: runs, swap experiment, judges, analysis and human check, with a README
+  analysis/            the statistics scripts: revision_stats.py, fallback_table.py and their saved output
   posthoc/             the post hoc stream scripts (S1-S16, S5 cross-check), one folder per stream, with a README
   test_run/            helpers used during the test: report_test.py, cellstate.py, infra_cleanup.py, finish_todo.py,
                        launch.ps1, ollama_watchdog.ps1, reader_smoke.py, balance_check.py
@@ -80,8 +81,6 @@ results/
   posthoc/             the post hoc experiments of November 2026 (S1-S17, see below): RESULTS.md per stream,
                        results.json and tables, per-question runs, answers, judge verdicts, ledgers, checks
   RESULTS_REGISTRY.jsonl   one row per (set, arm, reader) result reported for the frozen test and dev
-paper_journal/, paper/ earlier versions of the manuscript, which cover the exploration set only; kept for their analysis
-                       scripts (paper/analysis/)
 skills/choose-rag/     an Agent Skill for Claude and OpenAI Codex that turns the paper's findings into a RAG
                        recommendation (see "Choose your RAG with Claude or Codex"); skills/choose-rag.zip is the
                        same folder zipped for upload to the Claude apps
@@ -180,7 +179,7 @@ python -m venv .venv            # the study used CPython 3.14.0 on Windows 11
 - Paths: `config.yaml` and the scripts in `code/test_freeze` hard-code the original Windows locations
   (`D:/KareOne/RAG Paper`, `D:/KareOne/RAG-Paper-upgrades`). Edit `paths.project_root` and the path constants at the
   top of those scripts to match your checkout. The re-scoring and analysis scripts (`code/test_run/report_test.py`,
-  `code/test_run/human_merge_sym.py`, `paper/analysis/*.py`) resolve their paths from the repository layout and need
+  `code/test_run/human_merge_sym.py`, `code/analysis/*.py`) resolve their paths from the repository layout and need
   no edits; `--root` / `ANYRAG_ROOT` and `ANYRAG_TEST_DIR`, `ANYRAG_FREEZE_DIR`, `ANYRAG_CODE_DIR` override them.
 
 ## Reproducing the results
@@ -192,8 +191,8 @@ python -m venv .venv            # the study used CPython 3.14.0 on Windows 11
 2. **Re-score without any model call**: `code/test_run/report_test.py` rebuilds `TEST_RESULTS.md` and
    `test_results.json` from the records, verdicts and ledgers in `results/test/` (it overwrites them in place).
    `code/test_run/human_merge_sym.py` rebuilds the symmetric human/machine merge from both review sessions, after
-   reproducing the superseded asymmetric merge cell for cell. `python paper/analysis/revision_stats.py` and
-   `python paper/analysis/fallback_table.py` recompute the paper's revised statistics and the fallback table.
+   reproducing the superseded asymmetric merge cell for cell. `python code/analysis/revision_stats.py` and
+   `python code/analysis/fallback_table.py` recompute the paper's revised statistics and the fallback table.
    All verdicts, token counts and costs are in the released records.
 3. **Re-run the test** (costs money; the original run is one-shot and must not be repeated as "the" test): with the
    corpora rebuilt and indexes prebuilt (`test_freeze/prebuild_indexes_v2.py`), `run_test.py plan`, then

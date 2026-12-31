@@ -1,7 +1,7 @@
 """S6 analysis (no model calls): scores of the S6 arms (own pinned-judge verdicts) next to the frozen GLM arms (saved
 machine verdicts via report_test.load/score), paired comparisons with the revision_stats method (bounds over
 unresolved cells, exact sign-test range, bootstrap over questions and over the connected components of source
-families; the helper functions below are copied verbatim from paper/analysis/revision_stats.py, which cannot be
+families; the helper functions below are copied verbatim from code/analysis/revision_stats.py, which cannot be
 imported without rewriting its outputs). Writes analysis.json."""
 import itertools
 import json

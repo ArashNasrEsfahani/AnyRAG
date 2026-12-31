@@ -1,7 +1,7 @@
 """S3 analysis: the two agent arms vs the frozen GLM arms on the 96 test questions (no model calls).
 
 Frozen side: work/datasets_v2/test_run/report_test.py (load / score / token_cell / sign_p; read-only import).
-Paired statistics: the same procedure as paper/analysis/revision_stats.py (diff bounds over unresolved cells, exact
+Paired statistics: the same procedure as code/analysis/revision_stats.py (diff bounds over unresolved cells, exact
 sign-test range over every assignment, bootstrap over questions and over the connected components of source
 families, 10,000 resamples, seed 0). revision_stats.py is not imported because importing it rewrites its own outputs;
 its functions are re-implemented here verbatim in logic.

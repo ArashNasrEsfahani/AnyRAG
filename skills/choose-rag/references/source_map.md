@@ -1,6 +1,6 @@
 # Sources: cited by title
 
-`evidence.json` cites the journal manuscript (`paper_journal/main.pdf`, 38 pages, in preparation, with no
+`evidence.json` cites the journal manuscript (in preparation and not in this repository, so files under `paper/` are named for reference only; it has no
 appendix and no supplement) by the **titles** of its tables, figures and sections, not by their numbers, because
 the numbers can change before publication (they already changed once, from the preprint build to the journal
 manuscript). Each card's `source.paper` holds the citation in English and Persian, for example:

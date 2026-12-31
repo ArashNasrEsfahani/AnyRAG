@@ -99,7 +99,7 @@ def sign_p(b, w):
 
 
 def components(qs):
-    """Connected components of shared source families (same construction as paper/analysis/revision_stats.py)."""
+    """Connected components of shared source families (same construction as code/analysis/revision_stats.py)."""
     QROWS = {}
     for line in open(REPO / "work" / "datasets_v2" / "test_freeze" / "questions" / "test_v2judge_all.jsonl",
                      encoding="utf-8-sig"):

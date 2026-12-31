@@ -31,7 +31,7 @@ REC, VER = RT.load()
 ANS, AB = RT.ANS, RT.AB
 
 # ---------------------------------------------------------------- revision_stats helpers (unchanged source)
-SRC = REPO / "paper" / "analysis" / "revision_stats.py"
+SRC = REPO / "code" / "analysis" / "revision_stats.py"
 tree = ast.parse(SRC.read_text(encoding="utf-8"))
 want = {"find", "sign_p", "diff_vectors", "sign_range", "boot_mean", "compare"}
 mod = ast.Module(body=[n for n in tree.body if isinstance(n, ast.FunctionDef) and n.name in want], type_ignores=[])

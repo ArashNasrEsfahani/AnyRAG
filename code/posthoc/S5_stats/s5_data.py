@@ -1,9 +1,9 @@
 """S5 data extraction + reproduction check (no API calls, CPU only).
 
-Loads the frozen test verdicts through report_test.py (via paper/analysis/layout.py, read-only), copies the
+Loads the frozen test verdicts through report_test.py (via code/analysis/layout.py, read-only), copies the
 revision_stats.py helpers (families -> connected components; sign-p range; cluster bootstrap) WITHOUT importing
-revision_stats.py (importing it would rewrite paper/analysis/revision_stats.json), writes cells.json and checks the
-loaded data against paper/analysis/revision_stats.json and test_results.json.
+revision_stats.py (importing it would rewrite code/analysis/revision_stats.json), writes cells.json and checks the
+loaded data against code/analysis/revision_stats.json and test_results.json.
 
     CUDA_VISIBLE_DEVICES= .venv/Scripts/python.exe work/posthoc_2026-11/S5_stats/s5_data.py
 """
@@ -14,7 +14,7 @@ from pathlib import Path
 os.environ["CUDA_VISIBLE_DEVICES"] = ""
 OUT = Path(__file__).resolve().parent
 ROOT = OUT.parent.parent.parent
-sys.path.insert(0, str(ROOT / "paper" / "analysis"))
+sys.path.insert(0, str(ROOT / "code" / "analysis"))
 import layout  # noqa
 LAY = layout.resolve()
 TR = LAY["test"]
@@ -58,7 +58,7 @@ data = {"readers": RT.READERS, "arms": RT.ARMS, "primary": P, "qids": QIDS, "ans
 # ------------------------------------------------------------------ reproduction check
 import s5_lib as L
 D = L.load()
-ref = json.loads((ROOT / "paper" / "analysis" / "revision_stats.json").read_text(encoding="utf-8"))
+ref = json.loads((ROOT / "code" / "analysis" / "revision_stats.json").read_text(encoding="utf-8"))
 tres = json.loads((TR / "test_results.json").read_text(encoding="utf-8"))
 log, bad = [], 0
 def chk(name, got, exp):

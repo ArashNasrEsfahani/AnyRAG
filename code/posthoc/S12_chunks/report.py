@@ -33,7 +33,7 @@ def jl(p):
     return [json.loads(l) for l in open(p, encoding="utf-8") if l.strip()] if p.is_file() else []
 
 
-SRC = PK.ROOT / "paper" / "analysis" / "revision_stats.py"
+SRC = PK.ROOT / "code" / "analysis" / "revision_stats.py"
 tree = ast.parse(SRC.read_text(encoding="utf-8"))
 want = {"find", "sign_p", "diff_vectors", "sign_range", "boot_mean", "compare"}
 mod = ast.Module(body=[n for n in tree.body if isinstance(n, ast.FunctionDef) and n.name in want], type_ignores=[])

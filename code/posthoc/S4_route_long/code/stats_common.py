@@ -1,5 +1,5 @@
 """Frozen-test loading and paired statistics for S4. The statistics functions are copied from
-paper/analysis/revision_stats.py (find / diff_vectors / sign_range / boot_mean / compare; same seeds and resample
+code/analysis/revision_stats.py (find / diff_vectors / sign_range / boot_mean / compare; same seeds and resample
 counts) because that module runs and writes its own outputs on import. Scores come from report_test.load/score."""
 import itertools
 import json
