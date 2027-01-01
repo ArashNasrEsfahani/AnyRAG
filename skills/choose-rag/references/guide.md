@@ -1,6 +1,6 @@
 # Plain-English decision guide
 
-From *Don't Blame the Reader: A Controlled Study of How Retrieved Evidence Decides RAG Answers*
+From *Don't Blame the Reader: A Controlled Comparison of RAG Methods*
 (Arash Nasr Esfahani, University of Tehran, in preparation). This is the paper's recommendation table
 (Table “Practical recommendations with supporting evidence and confidence” in the journal manuscript) rewritten in plain words, with the
 context a practitioner needs to use it. Evidence ids in brackets point into `evidence.json`.

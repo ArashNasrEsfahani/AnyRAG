@@ -3,7 +3,7 @@
 **Choose the best RAG for your project.**
 
 Code, benchmark and results for the paper
-*Don't Blame the Reader: A Controlled Study of How Retrieved Evidence Decides RAG Answers*
+*Don't Blame the Reader: A Controlled Comparison of RAG Methods*
 (Arash Nasr Esfahani and Hedieh Sajedi, University of Tehran; manuscript in preparation).
 
 Project page: https://arashnasresfahani.github.io/AnyRAG/
@@ -26,8 +26,10 @@ same reader, GLM-5.3-flash:
 
 - **The search agent leads HR by 24 points.** A human check suggests a smaller lead of 11 to 18 points.
 - **The gain of the reranker over hybrid search is about 5 points and is not established.**
-- **The evidence decides the answer.** Adding the missing passages gave 84% correct answers against 28% in the control.
-  Removing the needed passages gave 22% against 93%.
+- **With a single search, a frontier model is at most 1.5 points better than the open one.** It reaches 91.3% when it also runs the search.
+- **The setups differ mainly in how often they deliver the needed passages.** With all of them in the pack, 87 to 91% of the
+  answers are correct in every setup. In a swap experiment, adding the missing passages gave 84% correct answers against 28% in
+  the control, and removing the needed passages gave 22% against 93%.
 
 The **exploration set** (156 questions, 90 answerable test questions) was used first, to test four pipelines once and to study
 many variants. The test was inconclusive:
@@ -240,7 +242,7 @@ score is available.
 
 ```bibtex
 @unpublished{nasresfahani2026reader,
-  title  = {Don't Blame the Reader: A Controlled Study of How Retrieved Evidence Decides RAG Answers},
+  title  = {Don't Blame the Reader: A Controlled Comparison of RAG Methods},
   author = {Nasr Esfahani, Arash and Sajedi, Hedieh},
   year   = {2026},
   note   = {Manuscript in preparation}

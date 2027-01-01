@@ -9,7 +9,7 @@ pipeline and, for an existing stack, the changes to make file by file. Each part
 evidence, a confidence label (Strong / Tentative / Measured) and the paper source, plus what to avoid,
 the trade-offs, and a recipe to check the result on your own questions.
 
-The evidence comes from *Don't Blame the Reader: A Controlled Study of How Retrieved Evidence Decides RAG Answers* (Arash Nasr Esfahani, University of Tehran, in preparation). It rests on 90 test
+The evidence comes from *Don't Blame the Reader: A Controlled Comparison of RAG Methods* (Arash Nasr Esfahani, University of Tehran, in preparation). It rests on 90 test
 questions, one primary reader and one judge, and most analyses are post hoc. The skill says so every
 time, and it tells you when your situation is outside what the study tested.
 
@@ -208,4 +208,4 @@ python scripts/sign_test.py results.csv                  # question_id,a,b[,excl
 ## Licence and citation
 
 Data and text follow the AnyRAG release licences (code MIT, data CC BY 4.0). Cite the paper:
-Arash Nasr Esfahani, *Don't Blame the Reader: A Controlled Study of How Retrieved Evidence Decides RAG Answers*, University of Tehran, in preparation.
+Arash Nasr Esfahani, *Don't Blame the Reader: A Controlled Comparison of RAG Methods*, University of Tehran, in preparation.
